@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "JetBrainsMono";
+  src: url("/fonts/JetBrainsMono-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  /* --font-sans: "JetBrainsMono", ui-sans-serif, system-ui, sans-serif; */
+  --font-mono: "JetBrainsMono", ui-monospace, monospace;
+}
