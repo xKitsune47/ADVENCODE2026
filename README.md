@@ -23,3 +23,29 @@ Tested Polish and English (my own opinion on how they performed!):
 | music | 4/10 | 7/10 |
 
 The more background noise there was (i.e. music), the worse the model would perform, especially seen in Polish, where I had a few "to z filmu to z filmu to z filmu" looping over and over again.
+
+## Project 5: [Lorem Ipsum placeholder post generator](./post-generator/)
+
+Express.js API with randomized Lorem Ipsum posts for data mocking.
+
+Posts have:
+
+- title
+- description
+- image
+- likes
+- dislikes
+- comments
+  - comment's poster name
+  - comment description
+  - comment likes
+  - comment dislikes
+
+Customizable quantity and length:
+
+- posts
+- paragraphs
+- title words
+- like multiplier
+- comments
+- max comment words
