@@ -49,3 +49,13 @@ Customizable quantity and length:
 - like multiplier
 - comments
 - max comment words
+
+## Project 6: [Simple network analyzer](./network-analyzer/)
+
+Network analyzer that shows connected devices to the local network
+
+Example output:
+
+| IP            | MAC Address       | Device name |
+| ------------- | ----------------- | ----------- |
+| 192.168.100.1 | 00:00:00:00:00:00 | unknown     |
