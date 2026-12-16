@@ -59,3 +59,9 @@ Example output:
 | IP            | MAC Address       | Device name |
 | ------------- | ----------------- | ----------- |
 | 192.168.100.1 | 00:00:00:00:00:00 | unknown     |
+
+## Project 7: skipped 😔
+
+## Project 8: [JSON linter/formatter]
+
+Local, in-browser JSON linting/formatting and verifying.
