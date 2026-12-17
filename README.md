@@ -62,7 +62,7 @@ Example output:
 
 ## Project 7: skipped 😔
 
-## Project 8: [JSON linter/formatter]
+## Project 8: [JSON linter/formatter](./json-linter/)
 
 Local, in-browser JSON linting/formatting and verifying.
 
