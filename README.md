@@ -65,3 +65,9 @@ Example output:
 ## Project 8: [JSON linter/formatter]
 
 Local, in-browser JSON linting/formatting and verifying.
+
+## Project 9: [LAN chat](./lan-chat/)
+
+Simple real-time chat over WebSockets, working only in the local network. Pick a nick, connect and talk with other devices in the same network
+
+Run by using `npm run server` and `npm run dev`
