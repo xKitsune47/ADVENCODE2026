@@ -71,3 +71,7 @@ Local, in-browser JSON linting/formatting and verifying.
 Simple real-time chat over WebSockets, working only in the local network. Pick a nick, connect and talk with other devices in the same network
 
 Run by using `npm run server` and `npm run dev`
+
+## Project 10: [Time zone converter](./time-zone-converter/)
+
+Convert date and time from one time zone to many others at once.
